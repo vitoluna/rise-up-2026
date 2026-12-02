@@ -81,7 +81,7 @@ A IA só sugere: nenhuma ação é executada sem o analista. Abrindo as páginas
 
 O SecView está hospedado no Render e pode ser acessado publicamente, sem instalar nada:
 
-🔗 [https://secview.onrender.com](https://secview.onrender.com)
+🔗 [https://secviewriseup.onrender.com](https://secviewriseup.onrender.com/login.html))
 
 
 ## Estrutura do repositório
